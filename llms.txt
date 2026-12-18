@@ -1,0 +1,19 @@
+# smart-crop-saas-python
+
+> A typed Python tenant workflow for publishing smart-cropped image variants.
+
+## What this repository proves
+
+User outcome: Publishes tenant-scoped image variants with a typed workflow and migration checklist.
+Use case: creator image variants
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `image.smart_crop`
+
+Infrai capabilities used: image.smart_crop, storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `tests/test_smart_crop_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
